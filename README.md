@@ -1,5 +1,11 @@
 # STALZONE OPTIMIZER
 
+<div align="center">
+  <a href="https://github.com/brickguruvacuum/STALZONE-OPTIMIZER-free/releases" target="_blank">
+    <img src="https://img.shields.io/badge/DOWNLOAD-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="Download">
+  </a>
+</div>
+
 Приложение анализирует характеристики ПК, определяет производственный тир, и применяет 37 методов оптимизации: CPU affinity, RAM cleanup, GPU power management, network tweaks, диск, сервисы, визуальные эффекты и игровые настройки.
 
 ## Возможности
